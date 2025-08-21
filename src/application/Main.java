@@ -8,14 +8,13 @@ public class Main {
         Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
 
-        Product product = new Product();
         System.out.println("Enter product data: ");
         System.out.print("Name: ");
-        product.name = sc.nextLine();
+        String name = sc.nextLine();
         System.out.print("Price: ");
-        product.price = sc.nextDouble();
-        System.out.print("Quantity in stock: ");
-        product.quant = sc.nextInt();
+        double price = sc.nextDouble();
+
+        Product product = new Product(name, price);
 
         System.out.println("\nProduct data: " + product.toString());
 
