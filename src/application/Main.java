@@ -15,7 +15,8 @@ public class Main {
         double price = sc.nextDouble();
 
         Product product = new Product(name, price);
-
+        product.setName("Computer");
+        System.out.println("name: " + product.getName());
         System.out.println("\nProduct data: " + product.toString());
 
         System.out.println("\nEnter the number of products to be added in stock: ");

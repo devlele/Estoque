@@ -1,11 +1,13 @@
 package entities;
 
 public class Product {
-    public String name;
-    public double price;
-    public int quant;
+    //Atributos
+    private String name;
+    private double price;
+    private int quant;
 
-    public Product(){//construtor padrão
+    //Construtores
+    public Product(){ //construtor padrão
     }
     public Product(String name, double price, int quant){
         this.name = name;
@@ -17,14 +19,30 @@ public class Product {
         this. price = price;
     }
 
+    //Getters e Setters
+    public String getName(){
+        return name;
+    }
+    public void setName(String name){
+        this.name = name;
+    }
+    public double getPrice(){
+        return price;
+    }
+    public void setPrice(double price){
+        this.price = price;
+    }
+    public int getQuant(){
+        return quant;
+    }
+
+    //Métodos
     public double totalValueStock(){
         return price * quant;
     }
-
     public void addProducts(int quant){
         this.quant += quant;
     }
-
     public void removeProduct(int quant){
         this.quant -= quant;
     }
